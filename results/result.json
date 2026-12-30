@@ -1,0 +1,17 @@
+{
+ "name": "rob4_videopolicy",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4543,
+ "chance": 0.8008,
+ "first10_loss": 1.12575,
+ "last10_loss": 0.26572,
+ "gpu_h": 0.335,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 17:43",
+ "notes": "Video Policy (Liang et al. 2025): video generator with an action decoder on its hidden states; the action loss does not change the video model; open loop, normalised actions; with the images of other frames 0.9811 (information); 20.3 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 5.6 GiB; seed 777"
+}
